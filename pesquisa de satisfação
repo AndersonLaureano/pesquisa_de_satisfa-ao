@@ -1,0 +1,40 @@
+  # Programa de Pesquisa de Satisfação.
+  # Estrutura de repetição: FOR
+  
+  # Definição do número de entrevistados (mude para 50 para a versão final)
+  TOTAL_ENTREVISTADOS = 10 
+  
+  # Contadores para armazenar os resultados
+  qtd_excelente = 0
+  qtd_bom = 0
+  qtd_ruim = 0
+  
+  print("--- PESQUISA DE SATISFAÇÃO TUDOWEB ---")
+  print("Opções: 1-EXCELENTE | 2-BOM | 3-RUIM\n")
+  
+  # Início da estrutura de repetição FOR
+  for i in range(1, TOTAL_ENTREVISTADOS + 1):
+      print(f"Entrevistado nº {i}")
+      
+      # Coleta de dados
+      nome = input("Digite o nome: ")
+      idade = input("Digite a idade: ")
+      opiniao = input("Digite a sua opinião (1, 2 ou 3): ")
+      
+      # Estrutura de decisão para verificar a opinião
+      if opiniao == "1":
+          qtd_excelente += 1
+      elif opiniao == "2":
+          qtd_bom += 1
+      elif opiniao == "3":
+          qtd_ruim += 1
+      else:
+          print("Opção inválida! Resposta não contabilizada.")
+      
+      print("-" * 30)
+  
+  # Exibição dos resultados finais
+  print("\n--- RESULTADO FINAL DA PESQUISA ---")
+  print(f"a) Quantidade de respostas 'EXCELENTE': {qtd_excelente}")
+  print(f"b) Quantidade de respostas 'RUIM': {qtd_ruim}")
+print(f"Total de participantes: {TOTAL_ENTREVISTADOS}")
